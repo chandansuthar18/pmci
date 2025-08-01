@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PMCI Online Admission Form | Performance Masters Career Institute</title>
+  <link rel="stylesheet" href="./assets/css/admission.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="form-container">
+    <header class="form-header">
+      <div class="logo-container">
+        <img src="./assets/images/favicon1.jpg" alt="PMCI Logo" class="logo">
+      </div>
+      <h1>Online Admission Form</h1>
+      <p class="institute-name">Performance Masters Career Institute</p>
+    </header>
+
+    <form id="pmciAdmissionForm" class="admission-form">
+      <!-- Progress Indicator -->
+      <div class="progress-container">
+        <div class="progress-steps">
+          <div class="step active" data-step="1">1</div>
+          <div class="step" data-step="2">2</div>
+          <div class="step" data-step="3">3</div>
+          <div class="step" data-step="4">4</div>
+          <div class="step" data-step="5">5</div>
+        </div>
+      </div>
+
+      <!-- Personal Information Section -->
+      <section class="form-section active" id="section1">
+        <h2><i class="fas fa-user-circle"></i> Personal Information</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="full_name">Full Name (as per CNIC) <span class="required">*</span></label>
+            <input type="text" id="full_name" name="full_name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="father_name">Father's Name <span class="required">*</span></label>
+            <input type="text" id="father_name" name="father_name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="dob">Date of Birth <span class="required">*</span></label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="gender">Gender <span class="required">*</span></label>
+            <select id="gender" name="gender" required>
+              <option value="">Select Gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="cnic">CNIC / B-Form Number <span class="required">*</span></label>
+            <input type="text" id="cnic" name="cnic" placeholder="XXXXX-XXXXXXX-X" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="passport">Passport Number (Optional)</label>
+            <input type="text" id="passport" name="passport">
+          </div>
+          
+          <div class="form-group">
+            <label for="nationality">Nationality <span class="required">*</span></label>
+            <input type="text" id="nationality" name="nationality" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="marital_status">Marital Status <span class="required">*</span></label>
+            <select id="marital_status" name="marital_status" required>
+              <option value="">Select Status</option>
+              <option value="single">Single</option>
+              <option value="married">Married</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-navigation">
+          <button type="button" class="btn-next">Next <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Contact Information Section -->
+      <section class="form-section" id="section2">
+        <h2><i class="fas fa-address-book"></i> Contact Information</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="mobile">Whatsapp Number <span class="required">*</span></label>
+            <input type="tel" id="mobile" name="mobile" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="alt_mobile">Alternate Contact Number</label>
+            <input type="tel" id="alt_mobile" name="alt_mobile">
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="present_address">Present Address <span class="required">*</span></label>
+            <textarea id="present_address" name="present_address" rows="3" required></textarea>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="permanent_address">Permanent Address <span class="required">*</span></label>
+            <textarea id="permanent_address" name="permanent_address" rows="3" required></textarea>
+          </div>
+        </div>
+        
+        <div class="form-navigation">
+          <button type="button" class="btn-prev"><i class="fas fa-arrow-left"></i> Previous</button>
+          <button type="button" class="btn-next">Next <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Academic Background Section -->
+      <section class="form-section" id="section3">
+        <h2><i class="fas fa-graduation-cap"></i> Academic Background</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="qualification_title">Qualification Title <span class="required">*</span></label>
+            <input type="text" id="qualification_title" name="qualification_title" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="field_of_study">Field of Study <span class="required">*</span></label>
+            <input type="text" id="field_of_study" name="field_of_study" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="year_of_passing">Year of Passing <span class="required">*</span></label>
+            <input type="number" id="year_of_passing" name="year_of_passing" min="1900" max="2099" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="institute_name">Institute Name <span class="required">*</span></label>
+            <input type="text" id="institute_name" name="institute_name" required>
+          </div>
+          
+          <div class="form-group full-width">
+            <label for="academic_document">Upload Academic Document <span class="required">*</span></label>
+            <div class="file-upload">
+              <input type="file" id="academic_document" name="academic_document" required>
+              <label for="academic_document" class="file-upload-label">
+                <i class="fas fa-cloud-upload-alt"></i> Choose File
+              </label>
+              <span class="file-name">No file chosen</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="form-navigation">
+          <button type="button" class="btn-prev"><i class="fas fa-arrow-left"></i> Previous</button>
+          <button type="button" class="btn-next">Next <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Course Selection Section -->
+      <section class="form-section" id="section4">
+        <h2><i class="fas fa-book-open"></i> Course Selection</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="program">Program/Certification Applying For<span class="required">*</span></label>
+            <select id="program" name="program" required>
+              <option value="">Select Program</option>
+              <option value="nclex-rn">NCLEX-RN Preparation</option>
+              <option value="usmle">USMLE Preparation</option>
+              <option value="ielts">IELTS Training</option>
+              <option value="cna">CNA Certification</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="study_mode">Preferred Study Mode <span class="required">*</span></label>
+            <select id="study_mode" name="study_mode" required>
+              <option value="">Select Mode</option>
+              <option value="online">Online</option>
+              <option value="on-campus">On-Campus</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="training_center">Preferred Training Center (City) <span class="required">*</span></label>
+            <select id="training_center" name="training_center" required>
+              <option value="">Select City</option>
+              <option value="karachi">Karachi</option>
+              <option value="lahore">Lahore</option>
+              <option value="islamabad">Islamabad</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="batch_timing">Preferred Batch Timing <span class="required">*</span></label>
+            <select id="batch_timing" name="batch_timing" required>
+              <option value="">Select Timing</option>
+              <option value="morning">Morning (9AM-12PM)</option>
+              <option value="evening">Evening (5PM-8PM)</option>
+              <option value="weekend">Weekend (Saturday-Sunday)</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-navigation">
+          <button type="button" class="btn-prev"><i class="fas fa-arrow-left"></i> Previous</button>
+          <button type="button" class="btn-next">Next <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <!-- Final Sections (Career, Documents, Declaration) -->
+      <section class="form-section" id="section5">
+        <h2><i class="fas fa-briefcase"></i> Career Preferences</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="target_country">Target Country <span class="required">*</span></label>
+            <select id="target_country" name="target_country" required>
+              <option value="">Select Country</option>
+              <option value="usa">USA</option>
+              <option value="uk">UK</option>
+              <option value="canada">Canada</option>
+              <option value="australia">Australia</option>
+              <option value="gulf">Gulf Countries</option>
+            </select>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-file-upload"></i> Document Uploads</h2>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="photo">Recent Passport Size Photo <span class="required">*</span></label>
+            <div class="file-upload">
+              <input type="file" id="photo" name="photo" accept="image/*" required>
+              <label for="photo" class="file-upload-label">
+                <i class="fas fa-cloud-upload-alt"></i> Choose Image
+              </label>
+              <span class="file-name">No file chosen</span>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="cnic_upload">CNIC / B-Form (Front & Back) <span class="required">*</span></label>
+            <div class="file-upload">
+              <input type="file" id="cnic_upload" name="cnic_upload" accept="image/*,application/pdf" required>
+              <label for="cnic_upload" class="file-upload-label">
+                <i class="fas fa-cloud-upload-alt"></i> Choose File
+              </label>
+              <span class="file-name">No file chosen</span>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="certificates">Additional Academic Certificates</label>
+            <div class="file-upload">
+              <input type="file" id="certificates" name="certificates" multiple>
+              <label for="certificates" class="file-upload-label">
+                <i class="fas fa-cloud-upload-alt"></i> Choose Files
+              </label>
+              <span class="file-name">No files chosen</span>
+            </div>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-file-signature"></i> Declaration & Consent</h2>
+        <div class="form-grid">
+          <div class="form-group full-width checkbox-group">
+            <input type="checkbox" id="confirm_info" name="confirm_info" required>
+            <label for="confirm_info">I confirm that the information provided above is true and accurate. <span class="required">*</span></label>
+          </div>
+          
+          <div class="form-group full-width checkbox-group">
+            <input type="checkbox" id="consent_pmci" name="consent_pmci">
+            <label for="consent_pmci">I agree to receive communication from PMCI regarding my application.</label>
+          </div>
+          
+          <div class="form-group">
+            <label for="signature">Signature (Full Name in CAPITAL Letters) <span class="required">*</span></label>
+            <input type="text" id="signature" name="signature" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="submission_date">Date of Submission <span class="required">*</span></label>
+            <input type="date" id="submission_date" name="submission_date" required>
+          </div>
+        </div>
+            
+            <div class="form-navigation">
+              <button type="button" class="btn-prev"><i class="fas fa-arrow-left"></i> Previous</button>
+              <button type="submit" class="btn-submit">Submit Application <i class="fas fa-paper-plane"></i></button>
+            </div>
+          </section>
+
+    <footer class="form-footer">
+      <p>© 2025 Performance Masters Career Institute. All rights reserved.</p>
+      <p>Need help? Contact us at <a href="mailto:admissions@pmci.edu.pk">admissions@pmci.edu.pk</a></p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/admission.js"></script>
+</body>
+</html>

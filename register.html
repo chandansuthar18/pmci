@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMCI - Sign Up</title>
+    <link rel="stylesheet" href="./assets/css/signup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="./assets/images/favicon.jpg">
+</head>
+<body>
+    <div class="signup-wrapper">
+        <div class="signup-container">
+            <!-- Error messages will be inserted here by JavaScript -->
+            <div id="errorContainer" class="alert-danger" style="display:none;">
+                <ul id="errorList"></ul>
+            </div>
+            
+            <div class="signup-logo">
+                <img src="./assets/images/favicon1.jpg" alt="PMCI Logo">
+                <div class="logo-text">
+                    <h1>Performance Career Master Institute</h1>
+                    <p>US Based Nursing Certification</p>
+                </div>
+            </div>
+
+            <div class="signup-header">
+                <h2>Create Your Account</h2>
+                <p>Already have an account? <a href="login.html">Sign in</a></p>
+            </div>
+
+            <form id="signupForm" class="signup-form">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-input">
+                        <input type="password" id="password" name="password" placeholder="Create a password" required minlength="8">
+                        <i class="fas fa-eye toggle-password" id="togglePassword"></i>
+                    </div>
+                    <div class="password-strength">
+                        <div class="strength-meter">
+                            <div class="strength-bar"></div>
+                        </div>
+                        <span class="strength-text">Password strength</span>
+                    </div>
+                    <small class="password-hint">Minimum 8 characters with at least one number and special character</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                    <span id="passwordMatchError" class="error-message"></span>
+                </div>
+
+                <div class="form-group terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a></label>
+                </div>
+
+                <button type="submit" class="signup-btn">Create Account</button>
+            
+                <div class="divider">
+                    <span>or</span>
+                </div>
+
+                <div class="social-signup">
+                    <button type="button" class="social-btn google">
+                        <i class="fab fa-google"></i> Sign up with Google
+                    </button>
+                    <button type="button" class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i> Sign up with Facebook
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/images/whatsapp-icon.png" alt="Chat on WhatsApp">
+        </a>
+    </div>
+
+    <script src="./assets/js/signup.js"></script>
+</body>
+</html>
